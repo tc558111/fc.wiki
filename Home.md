@@ -1,1 +1,1 @@
-Welcome to the fc wiki!
+Welcome to the PCAL wiki!
