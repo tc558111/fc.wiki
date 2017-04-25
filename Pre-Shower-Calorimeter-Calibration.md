@@ -1,1 +1,1 @@
-Welcome to the PCAL wiki!
+The calibration of the CLAS12 Pre-shower Calorimeter is a collective effort by C. Smith (University of Virginia), N. Compton(Ohio University) and T. Chetry(Ohio University).
